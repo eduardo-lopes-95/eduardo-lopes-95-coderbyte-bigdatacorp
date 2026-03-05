@@ -1,0 +1,80 @@
+############################
+# Visual Studio / IDEs
+############################
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+############################
+# Build results
+############################
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+############################
+# .NET Core
+############################
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+############################
+# NuGet
+############################
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# Test results
+############################
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+############################
+# ASP.NET / Web
+############################
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+appsettings.Development.json
+appsettings.Local.json
+
+############################
+# Rider
+############################
+*.sln.iml
+
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Backup & temp
+############################
+*.tmp
+*.bak
+*.swp
+*~
